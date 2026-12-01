@@ -101,13 +101,25 @@ def generate_assembly(num_instructions, filename="test.S"):
 	    elif category == "CSR_R":
                 instr = random.choice(CSR_R)
                 csr = random.choice(CSR_ADDRS)
-                f.write("    %s %s, %s, %s\n" % (instr, rd, csr, rs1))
+                if csr == "0x340":
+                    f.write("    %s %s, %s, %s\n" % (instr, rd, csr, rs1))
+                elif csr in ["0x305", "0x341"]: # mtvec, mepc: keep 4-byte aligned (bits[1:0] = 00)
+                    f.write("    andi x29, %s, -4\n" % rs1)
+                    f.write("    %s %s, %s, x29\n" % (instr, rd, csr))
+                else: # mstatus, mie, mcause, mip: safe read without corrupting WARL bits
+                    f.write("    csrrs %s, %s, x0\n" % (rd, csr))
+
             elif category == "CSR_I":
                 instr = random.choice(CSR_I)
                 csr = random.choice(CSR_ADDRS)
-                uimm = random.randint(0, 31)
-                f.write("    %s %s, %s, %d\n" % (instr, rd, csr, uimm))
-
+                if csr == "0x340":
+                    uimm = random.randint(0, 31)
+                    f.write("    %s %s, %s, %d\n" % (instr, rd, csr, uimm))
+                elif csr in ["0x305", "0x341"]: # mtvec, mepc: 4-byte aligned uimm only
+                    uimm = random.choice([0, 4, 8, 12, 16, 20, 24, 28])
+                    f.write("    %s %s, %s, %d\n" % (instr, rd, csr, uimm))
+                else: # mstatus, mie, mcause, mip: safe zero-modify read
+                    f.write("    csrrsi %s, %s, 0\n" % (rd, csr))
 
         f.write("\n_finish:\n")
         f.write("    j _finish\n")

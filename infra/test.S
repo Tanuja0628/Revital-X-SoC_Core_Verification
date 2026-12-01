@@ -9,221 +9,235 @@ _start:
     srai x10, x5, 31
     slt x11, x5, x6
     sltu x12, x5, x6
-    lui x28, 0x80020
-    sw x0, 0(x28)
-    lw x13, 0(x28)
     lui x30, 0x80010
-    li x1, 774
-    li x2, -714
-    li x3, -572
-    li x4, 556
-    li x5, 525
-    li x6, -362
-    li x7, 928
-    li x8, -688
-    li x9, 684
-    mul x26, x22, x12
-    sltu x5, x7, x22
-    sb x22, 24(x30)
-    csrrwi x7, 0x340, 1
-    srai x27, x22, 8
-    srli x23, x27, 19
-    xori x14, x2, 1945
-    add x26, x20, x28
-    mulh x3, x27, x8
-    lui x2, 0x779cc
-    auipc x22, 0xafe5a
-    mul x25, x10, x22
-    mul x7, x12, x4
-    ori x21, x24, -920
-    csrrc x17, 0x340, x23
-    srli x7, x7, 1
+    li x1, -770
+    li x2, 427
+    li x3, 585
+    li x4, 543
+    li x5, 948
+    li x6, -545
+    li x7, 200
+    li x8, -791
+    li x9, 765
     auipc x29, 0
     jalr x1, x29, 12
     nop
-    auipc x26, 0xab693
-    csrrc x25, 0x340, x18
-    auipc x25, 0x3715a
-    and x18, x21, x3
-    srli x21, x7, 20
-    csrrsi x28, 0x340, 5
-    sb x5, 32(x30)
-    slt x24, x28, x21
-    lui x23, 0xe9efc
-    srai x1, x1, 27
-    mulh x18, x25, x19
-    lui x19, 0xdcc6f
-    srli x21, x25, 27
-    auipc x14, 0x6c594
-    add x24, x7, x21
-    sub x24, x8, x9
-    auipc x9, 0x3c98
-    lui x19, 0xc0085
-    jal x8, 1f
-    nop
+    bne x5, x24, 1f
+    addi x1, x5, 1
 1:
-    sh x25, 24(x30)
-    mul x1, x15, x2
-    lui x24, 0xa3d0c
-    csrrc x7, 0x340, x14
-    srai x13, x10, 31
-    bltu x28, x21, 1f
-    addi x3, x28, 1
+    bgeu x15, x21, 1f
+    addi x25, x15, 1
 1:
-    slli x11, x12, 21
-    csrrw x27, 0x340, x1
-    jal x11, 1f
-    nop
+    srai x17, x3, 23
+    beq x13, x22, 1f
+    addi x4, x13, 1
 1:
-    lui x5, 0xda765
-    bne x10, x25, 1f
-    addi x26, x10, 1
+    mulh x14, x4, x19
+    bgeu x18, x19, 1f
+    addi x10, x18, 1
 1:
-    auipc x14, 0x84b90
-    bne x2, x12, 1f
-    addi x1, x2, 1
+    lui x9, 0x88a1e
+    beq x11, x17, 1f
+    addi x14, x11, 1
 1:
-    csrrw x5, 0x340, x28
-    slli x19, x19, 3
-    srli x24, x10, 30
+    auipc x28, 0x70974
+    srli x24, x17, 13
+    lh x16, 28(x30)
+    addi x23, x16, 139
+    andi x29, x8, -4
+    csrrs x18, 0x341, x29
+    add x19, x22, x20
     auipc x29, 0
-    jalr x4, x29, 12
+    jalr x25, x29, 12
     nop
-    auipc x19, 0x24c1f
-    bge x28, x25, 1f
-    addi x20, x28, 1
+    auipc x6, 0x983db
+    slt x22, x16, x14
+    lw x18, 28(x30)
+    sw x18, 12(x30)
+    slli x5, x6, 23
+    bgeu x3, x9, 1f
+    addi x10, x3, 1
 1:
-    csrrwi x24, 0x340, 19
-    sh x3, 28(x30)
-    jal x6, 1f
-    nop
-1:
-    csrrsi x9, 0x340, 13
-    auipc x15, 0xbbcb7
-    lui x6, 0x341e9
-    bge x11, x25, 1f
-    addi x1, x11, 1
-1:
-    auipc x2, 0x823a2
-    mul x5, x18, x4
-    mul x26, x24, x20
-    or x13, x1, x12
-    auipc x11, 0x3d250
-    add x19, x6, x22
-    slt x18, x10, x10
-    lh x28, 28(x30)
-    csrrc x4, 0x340, x6
-    lui x21, 0x5f7a7
-    auipc x27, 0x554c4
-    bne x6, x15, 1f
-    addi x8, x6, 1
-1:
-    sra x26, x7, x17
-    csrrci x21, 0x340, 20
-    or x2, x28, x20
-    csrrs x18, 0x340, x26
-    mulh x2, x26, x22
-    lui x8, 0x1ba25
-    jal x23, 1f
+    mulh x28, x9, x11
+    lui x27, 0xde42d
+    jal x15, 1f
     nop
 1:
-    auipc x21, 0x730e1
-    csrrc x5, 0x340, x28
-    ori x9, x22, 1676
-    slli x28, x9, 28
-    bltu x10, x9, 1f
-    addi x12, x10, 1
+    bltu x8, x26, 1f
+    addi x21, x8, 1
 1:
-    mulh x7, x8, x5
-    sltu x22, x11, x1
-    csrrci x26, 0x340, 16
-    csrrci x7, 0x340, 6
-    blt x16, x18, 1f
-    addi x2, x16, 1
+    sh x26, 32(x30)
+    auipc x29, 0
+    jalr x28, x29, 12
+    nop
+    auipc x15, 0x1b33a
+    auipc x15, 0x54815
+    blt x7, x12, 1f
+    addi x22, x7, 1
 1:
-    blt x20, x13, 1f
-    addi x19, x20, 1
+    beq x2, x11, 1f
+    addi x24, x2, 1
 1:
-    xori x3, x10, -969
-    csrrci x13, 0x340, 8
-    sw x22, 12(x30)
-    srli x5, x14, 3
-    bge x19, x24, 1f
-    addi x25, x19, 1
+    sw x1, 28(x30)
+    auipc x29, 0
+    jalr x21, x29, 12
+    nop
+    srai x16, x6, 13
+    csrrwi x8, 0x340, 16
+    csrrsi x9, 0x304, 0
+    mulh x7, x14, x16
+    csrrsi x15, 0x300, 0
+    lui x11, 0x16316
+    slt x6, x28, x22
+    or x8, x20, x5
+    auipc x23, 0x8b9a9
+    ori x2, x2, -1057
+    slli x18, x8, 18
+    lb x15, 28(x30)
+    auipc x7, 0x5c668
+    sh x16, 32(x30)
+    csrrs x20, 0x300, x0
+    bgeu x25, x5, 1f
+    addi x26, x25, 1
 1:
-    csrrw x23, 0x340, x15
-    addi x25, x9, -1154
-    bne x7, x28, 1f
-    addi x6, x7, 1
+    auipc x29, 0
+    jalr x19, x29, 12
+    nop
+    sltiu x14, x8, -1358
+    sw x22, 0(x30)
+    auipc x3, 0x8474b
+    auipc x11, 0xe65d1
+    sb x14, 0(x30)
+    srl x17, x6, x14
+    auipc x4, 0xd1c3d
+    csrrsi x10, 0x305, 20
+    lw x8, 24(x30)
+    slli x10, x4, 26
+    srai x9, x12, 28
+    mul x24, x25, x24
+    add x20, x27, x28
+    srli x26, x10, 29
+    sltu x4, x10, x15
+    csrrsi x12, 0x304, 0
+    lw x6, 16(x30)
+    auipc x29, 0
+    jalr x25, x29, 12
+    nop
+    lui x13, 0x9e885
+    andi x29, x25, -4
+    csrrc x22, 0x305, x29
+    bne x25, x24, 1f
+    addi x12, x25, 1
 1:
-    lbu x23, 28(x30)
-    csrrw x28, 0x340, x14
-    csrrwi x8, 0x340, 5
-    lui x21, 0x7439f
-    sltiu x10, x19, 358
-    csrrwi x7, 0x340, 18
-    auipc x19, 0x23c42
-    mulh x9, x22, x5
-    csrrc x21, 0x340, x8
-    and x25, x13, x1
-    bne x25, x6, 1f
-    addi x13, x25, 1
+    auipc x26, 0xc4ba
+    slti x1, x6, -965
+    jal x17, 1f
+    nop
 1:
-    ori x1, x20, -1
-    auipc x8, 0x27bab
-    auipc x10, 0x7a678
-    mulh x24, x21, x21
-    csrrs x11, 0x340, x15
-    xori x10, x12, 326
-    srai x25, x20, 10
-    mulh x27, x4, x21
-    mul x26, x9, x21
-    bge x15, x19, 1f
-    addi x12, x15, 1
-1:
-    bgeu x22, x23, 1f
-    addi x17, x22, 1
-1:
-    csrrc x6, 0x340, x21
-    csrrwi x18, 0x340, 0
-    csrrw x1, 0x340, x2
-    csrrs x4, 0x340, x28
-    sra x23, x23, x3
-    auipc x28, 0xffdd6
-    mulh x26, x8, x14
+    auipc x23, 0x3d8a3
+    andi x29, x15, -4
+    csrrs x11, 0x341, x29
+    csrrsi x18, 0x300, 0
+    csrrs x21, 0x300, x0
+    csrrsi x18, 0x340, 2
+    xor x15, x3, x8
+    sltu x17, x4, x17
+    csrrs x14, 0x342, x0
+    addi x18, x24, -715
     auipc x29, 0
     jalr x9, x29, 12
     nop
-    lb x6, 20(x30)
-    lhu x19, 32(x30)
-    csrrs x26, 0x340, x15
-    csrrwi x20, 0x340, 14
-    lui x11, 0x2138f
-    lui x17, 0xe6c66
-    csrrci x25, 0x340, 12
-    slli x4, x28, 6
-    auipc x20, 0x6c7f
-    bge x24, x27, 1f
-    addi x9, x24, 1
+    andi x29, x13, -4
+    csrrs x3, 0x305, x29
+    slt x12, x27, x24
+    lui x4, 0x2cafb
+    auipc x29, 0
+    jalr x15, x29, 12
+    nop
+    csrrs x24, 0x340, x1
+    csrrsi x24, 0x342, 0
+    auipc x29, 0
+    jalr x1, x29, 12
+    nop
+    slti x26, x14, 291
+    lh x24, 24(x30)
+    bgeu x21, x26, 1f
+    addi x10, x21, 1
 1:
-    blt x10, x1, 1f
-    addi x10, x10, 1
+    sw x1, 32(x30)
+    lbu x7, 32(x30)
+    csrrsi x24, 0x342, 0
+    auipc x9, 0x40fc9
+    sub x6, x7, x28
+    lb x3, 0(x30)
+    lui x25, 0xbba4d
+    lb x16, 28(x30)
+    slli x10, x8, 9
+    sh x8, 16(x30)
+    lhu x11, 32(x30)
+    csrrsi x24, 0x300, 0
+    csrrwi x4, 0x340, 20
+    csrrs x19, 0x304, x0
+    lh x16, 4(x30)
+    mulh x9, x7, x9
+    sra x26, x8, x26
+    mulh x25, x15, x13
+    auipc x3, 0xa53f3
+    auipc x8, 0x2e8c9
+    blt x5, x14, 1f
+    addi x12, x5, 1
 1:
-    csrrw x27, 0x340, x17
-    bne x11, x20, 1f
-    addi x11, x11, 1
-1:
-    sltiu x8, x5, 1411
-    lw x11, 24(x30)
-    auipc x26, 0xce931
-    jal x10, 1f
+    sh x24, 12(x30)
+    srai x21, x16, 2
+    srai x2, x8, 14
+    csrrw x3, 0x340, x1
+    sll x21, x9, x5
+    sub x15, x19, x18
+    sltu x22, x13, x22
+    jal x19, 1f
     nop
 1:
-    auipc x9, 0x4107
-    jal x14, 1f
+    auipc x29, 0
+    jalr x5, x29, 12
+    nop
+    csrrsi x23, 0x300, 0
+    andi x5, x10, -1765
+    addi x23, x20, 189
+    srai x7, x5, 5
+    bltu x11, x9, 1f
+    addi x20, x11, 1
+1:
+    srai x15, x14, 27
+    sub x3, x17, x6
+    bgeu x14, x2, 1f
+    addi x12, x14, 1
+1:
+    mul x14, x15, x12
+    mul x2, x26, x25
+    lw x14, 32(x30)
+    beq x14, x18, 1f
+    addi x4, x14, 1
+1:
+    blt x15, x26, 1f
+    addi x4, x15, 1
+1:
+    jal x28, 1f
     nop
 1:
-    csrrci x25, 0x340, 2
+    csrrs x8, 0x304, x0
+    sltiu x20, x8, -1021
+    lui x17, 0x4d480
+    andi x29, x6, -4
+    csrrw x12, 0x305, x29
+    csrrs x2, 0x344, x0
+    sltiu x23, x27, -134
+    auipc x29, 0
+    jalr x3, x29, 12
+    nop
+    lbu x14, 32(x30)
+    lui x5, 0xba5cf
+    auipc x28, 0x63ab4
+    mulh x27, x26, x25
 
 _finish:
     j _finish

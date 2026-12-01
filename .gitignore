@@ -18,3 +18,13 @@ infra/test.S
 infra/ucli.key
 infra/vc_hdrs.h
 infra/verdi_config_file
+# Coverage & Verdi Directories
+infra/cov_work/
+infra/vdCovLog/
+*.vdb/
+
+# Wildcard Logs & Configs inside infra/
+infra/*.log
+infra/novas.conf
+infra/sim_corerv_test_*.log
+
