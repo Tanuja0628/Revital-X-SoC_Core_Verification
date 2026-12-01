@@ -1,0 +1,219 @@
+
+test.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+80000000 <_start>:
+80000000:	800002b7          	lui	x5,0x80000
+80000004:	fff28313          	addi	x6,x5,-1 # 7fffffff <__global_pointer$+0xffffe4b7>
+80000008:	fff00393          	addi	x7,x0,-1
+8000000c:	00029413          	slli	x8,x5,0x0
+80000010:	00135493          	srli	x9,x6,0x1
+80000014:	41f2d513          	srai	x10,x5,0x1f
+80000018:	0062a5b3          	slt	x11,x5,x6
+8000001c:	0062b633          	sltu	x12,x5,x6
+80000020:	80010f37          	lui	x30,0x80010
+80000024:	db000093          	addi	x1,x0,-592
+80000028:	ce600113          	addi	x2,x0,-794
+8000002c:	e4700193          	addi	x3,x0,-441
+80000030:	f8500213          	addi	x4,x0,-123
+80000034:	0f500293          	addi	x5,x0,245
+80000038:	38d00313          	addi	x6,x0,909
+8000003c:	df800393          	addi	x7,x0,-520
+80000040:	f6200413          	addi	x8,x0,-158
+80000044:	2f700493          	addi	x9,x0,759
+80000048:	02bd02b3          	mul	x5,x26,x11
+8000004c:	00e8e463          	bltu	x17,x14,80000054 <_start+0x54>
+80000050:	00188713          	addi	x14,x17,1
+80000054:	03c413b3          	mulh	x7,x8,x28
+80000058:	9792f717          	auipc	x14,0x9792f
+8000005c:	0159f463          	bgeu	x19,x21,80000064 <_start+0x64>
+80000060:	00198213          	addi	x4,x19,1
+80000064:	86fcf597          	auipc	x11,0x86fcf
+80000068:	e8b77b37          	lui	x22,0xe8b77
+8000006c:	00341e13          	slli	x28,x8,0x3
+80000070:	00c24463          	blt	x4,x12,80000078 <_start+0x78>
+80000074:	00120213          	addi	x4,x4,1 # 1 <_start-0x7fffffff>
+80000078:	24d2d697          	auipc	x13,0x24d2d
+8000007c:	305ee873          	csrrsi	x16,mtvec,29
+80000080:	01360463          	beq	x12,x19,80000088 <_start+0x88>
+80000084:	00160413          	addi	x8,x12,1
+80000088:	c5126493          	ori	x9,x4,-943
+8000008c:	017b3233          	sltu	x4,x22,x23
+80000090:	017f2623          	sw	x23,12(x30) # 8001000c <__global_pointer$+0xe4c4>
+80000094:	296eabb7          	lui	x23,0x296ea
+80000098:	341095f3          	csrrw	x11,mepc,x1
+8000009c:	342d70f3          	csrrci	x1,mcause,26
+800000a0:	00000e97          	auipc	x29,0x0
+800000a4:	00ce8767          	jalr	x14,12(x29) # 800000ac <_start+0xac>
+800000a8:	00000013          	addi	x0,x0,0
+800000ac:	45173693          	sltiu	x13,x14,1105
+800000b0:	8a1eb437          	lui	x8,0x8a1eb
+800000b4:	00000e97          	auipc	x29,0x0
+800000b8:	00ce8267          	jalr	x4,12(x29) # 800000c0 <_start+0xc0>
+800000bc:	00000013          	addi	x0,x0,0
+800000c0:	3402f873          	csrrci	x16,mscratch,5
+800000c4:	3401e1f3          	csrrsi	x3,mscratch,3
+800000c8:	d86ff297          	auipc	x5,0xd86ff
+800000cc:	3c889737          	lui	x14,0x3c889
+800000d0:	40395a13          	srai	x20,x18,0x3
+800000d4:	8881e113          	ori	x2,x3,-1912
+800000d8:	00c80633          	add	x12,x16,x12
+800000dc:	00000e97          	auipc	x29,0x0
+800000e0:	00ce87e7          	jalr	x15,12(x29) # 800000e8 <_start+0xe8>
+800000e4:	00000013          	addi	x0,x0,0
+800000e8:	01cf2a83          	lw	x21,28(x30)
+800000ec:	5361cc17          	auipc	x24,0x5361c
+800000f0:	1e5f6a37          	lui	x20,0x1e5f6
+800000f4:	3440ab73          	csrrs	x22,mip,x1
+800000f8:	00000e97          	auipc	x29,0x0
+800000fc:	00ce8ce7          	jalr	x25,12(x29) # 80000104 <_start+0x104>
+80000100:	00000013          	addi	x0,x0,0
+80000104:	3e40a793          	slti	x15,x1,996
+80000108:	147db793          	sltiu	x15,x27,327
+8000010c:	008006ef          	jal	x13,80000114 <_start+0x114>
+80000110:	00000013          	addi	x0,x0,0
+80000114:	736dc713          	xori	x14,x27,1846
+80000118:	00e6d193          	srli	x3,x13,0xe
+8000011c:	34196773          	csrrsi	x14,mepc,18
+80000120:	038a9233          	mulh	x4,x21,x24
+80000124:	0188ed33          	or	x26,x17,x24
+80000128:	305e1df3          	csrrw	x27,mtvec,x28
+8000012c:	3058b973          	csrrc	x18,mtvec,x17
+80000130:	00c90463          	beq	x18,x12,80000138 <_start+0x138>
+80000134:	00190493          	addi	x9,x18,1
+80000138:	01a5e463          	bltu	x11,x26,80000140 <_start+0x140>
+8000013c:	00158d93          	addi	x27,x11,1 # 6fcf065 <_start-0x79030f9b>
+80000140:	34451a73          	csrrw	x20,mip,x10
+80000144:	344a5373          	csrrwi	x6,mip,20
+80000148:	304c6773          	csrrsi	x14,mie,24
+8000014c:	3421fd73          	csrrci	x26,mcause,3
+80000150:	378028b7          	lui	x17,0x37802
+80000154:	34289973          	csrrw	x18,mcause,x17
+80000158:	344b9473          	csrrw	x8,mip,x23
+8000015c:	41915513          	srai	x10,x2,0x19
+80000160:	00dc6633          	or	x12,x24,x13
+80000164:	8870bb37          	lui	x22,0x8870b
+80000168:	00000e97          	auipc	x29,0x0
+8000016c:	00ce82e7          	jalr	x5,12(x29) # 80000174 <_start+0x174>
+80000170:	00000013          	addi	x0,x0,0
+80000174:	993cdab7          	lui	x21,0x993cd
+80000178:	00835513          	srli	x10,x6,0x8
+8000017c:	008007ef          	jal	x15,80000184 <_start+0x184>
+80000180:	00000013          	addi	x0,x0,0
+80000184:	285b87b7          	lui	x15,0x285b8
+80000188:	016b8463          	beq	x23,x22,80000190 <_start+0x190>
+8000018c:	001b8613          	addi	x12,x23,1 # 296ea001 <_start-0x56915fff>
+80000190:	300e3cf3          	csrrc	x25,mstatus,x28
+80000194:	340611f3          	csrrw	x3,mscratch,x12
+80000198:	30523af3          	csrrc	x21,mtvec,x4
+8000019c:	00000e97          	auipc	x29,0x0
+800001a0:	00ce8667          	jalr	x12,12(x29) # 800001a8 <_start+0x1a8>
+800001a4:	00000013          	addi	x0,x0,0
+800001a8:	002f0023          	sb	x2,0(x30)
+800001ac:	00000e97          	auipc	x29,0x0
+800001b0:	00ce86e7          	jalr	x13,12(x29) # 800001b8 <_start+0x1b8>
+800001b4:	00000013          	addi	x0,x0,0
+800001b8:	00961463          	bne	x12,x9,800001c0 <_start+0x1c0>
+800001bc:	00160d93          	addi	x27,x12,1
+800001c0:	f5c1f837          	lui	x16,0xf5c1f
+800001c4:	0091fdb3          	and	x27,x3,x9
+800001c8:	342ff973          	csrrci	x18,mcause,31
+800001cc:	d2e34e17          	auipc	x28,0xd2e34
+800001d0:	008f5883          	lhu	x17,8(x30)
+800001d4:	305a1cf3          	csrrw	x25,mtvec,x20
+800001d8:	00765463          	bge	x12,x7,800001e0 <_start+0x1e0>
+800001dc:	00160c93          	addi	x25,x12,1
+800001e0:	00687463          	bgeu	x16,x6,800001e8 <_start+0x1e8>
+800001e4:	00180993          	addi	x19,x16,1 # f5c1f001 <__global_pointer$+0x75c1d4b9>
+800001e8:	02940733          	mul	x14,x8,x9
+800001ec:	c16be737          	lui	x14,0xc16be
+800001f0:	30035af3          	csrrwi	x21,mstatus,6
+800001f4:	018f1603          	lh	x12,24(x30)
+800001f8:	00c11a93          	slli	x21,x2,0xc
+800001fc:	41575b93          	srai	x23,x14,0x15
+80000200:	47e40713          	addi	x14,x8,1150 # 8a1eb47e <__global_pointer$+0xa1e9936>
+80000204:	344136f3          	csrrc	x13,mip,x2
+80000208:	00231463          	bne	x6,x2,80000210 <_start+0x210>
+8000020c:	00130213          	addi	x4,x6,1
+80000210:	011e35b3          	sltu	x11,x28,x17
+80000214:	004d03b3          	add	x7,x26,x4
+80000218:	344a2c73          	csrrs	x24,mip,x20
+8000021c:	413dd213          	srai	x4,x27,0x13
+80000220:	002f2823          	sw	x2,16(x30)
+80000224:	3407b373          	csrrc	x6,mscratch,x15
+80000228:	340f71f3          	csrrci	x3,mscratch,30
+8000022c:	32a3f913          	andi	x18,x7,810
+80000230:	eb833337          	lui	x6,0xeb833
+80000234:	0077f933          	and	x18,x15,x7
+80000238:	008f2103          	lw	x2,8(x30)
+8000023c:	5eca4997          	auipc	x19,0x5eca4
+80000240:	342cdcf3          	csrrwi	x25,mcause,25
+80000244:	31e68993          	addi	x19,x13,798 # a4d2d396 <__global_pointer$+0x24d2b84e>
+80000248:	342de973          	csrrsi	x18,mcause,27
+8000024c:	016f2423          	sw	x22,8(x30)
+80000250:	00000e97          	auipc	x29,0x0
+80000254:	00ce8367          	jalr	x6,12(x29) # 8000025c <_start+0x25c>
+80000258:	00000013          	addi	x0,x0,0
+8000025c:	01b45463          	bge	x8,x27,80000264 <_start+0x264>
+80000260:	00140b13          	addi	x22,x8,1
+80000264:	00728463          	beq	x5,x7,8000026c <_start+0x26c>
+80000268:	00128893          	addi	x17,x5,1 # 586ff0c9 <_start-0x27900f37>
+8000026c:	0063d463          	bge	x7,x6,80000274 <_start+0x274>
+80000270:	00138613          	addi	x12,x7,1
+80000274:	00d8de33          	srl	x28,x17,x13
+80000278:	006f2623          	sw	x6,12(x30)
+8000027c:	3449abf3          	csrrs	x23,mip,x19
+80000280:	01721993          	slli	x19,x4,0x17
+80000284:	16320bb7          	lui	x23,0x16320
+80000288:	013d9813          	slli	x16,x27,0x13
+8000028c:	02e71ab3          	mulh	x21,x14,x14
+80000290:	00c55463          	bge	x10,x12,80000298 <_start+0x298>
+80000294:	00150613          	addi	x12,x10,1
+80000298:	0080066f          	jal	x12,800002a0 <_start+0x2a0>
+8000029c:	00000013          	addi	x0,x0,0
+800002a0:	00000e97          	auipc	x29,0x0
+800002a4:	00ce89e7          	jalr	x19,12(x29) # 800002ac <_start+0x2ac>
+800002a8:	00000013          	addi	x0,x0,0
+800002ac:	01b09463          	bne	x1,x27,800002b4 <_start+0x2b4>
+800002b0:	00108613          	addi	x12,x1,1
+800002b4:	01bb3533          	sltu	x10,x22,x27
+800002b8:	20eb2813          	slti	x16,x22,526
+800002bc:	02207437          	lui	x8,0x2207
+800002c0:	02bf0023          	sb	x11,32(x30)
+800002c4:	72113713          	sltiu	x14,x2,1825
+800002c8:	40602937          	lui	x18,0x40602
+800002cc:	4183d433          	sra	x8,x7,x24
+800002d0:	4037d933          	sra	x18,x15,x3
+800002d4:	344e7373          	csrrci	x6,mip,28
+800002d8:	01775b93          	srli	x23,x14,0x17
+800002dc:	008f0e23          	sb	x8,28(x30)
+800002e0:	00cb7b33          	and	x22,x22,x12
+800002e4:	344aae73          	csrrs	x28,mip,x21
+800002e8:	856ad317          	auipc	x6,0x856ad
+800002ec:	022511b3          	mulh	x3,x10,x2
+800002f0:	0080046f          	jal	x8,800002f8 <_start+0x2f8>
+800002f4:	00000013          	addi	x0,x0,0
+800002f8:	00394933          	xor	x18,x18,x3
+800002fc:	5ef40997          	auipc	x19,0x5ef40
+80000300:	0080056f          	jal	x10,80000308 <_start+0x308>
+80000304:	00000013          	addi	x0,x0,0
+80000308:	40d9d4b3          	sra	x9,x19,x13
+8000030c:	00f39b93          	slli	x23,x7,0xf
+80000310:	014f1623          	sh	x20,12(x30)
+80000314:	668bd097          	auipc	x1,0x668bd
+80000318:	44636417          	auipc	x8,0x44636
+8000031c:	340ef6f3          	csrrci	x13,mscratch,29
+80000320:	00399463          	bne	x19,x3,80000328 <_start+0x328>
+80000324:	00198c93          	addi	x25,x19,1 # def402fd <__global_pointer$+0x5ef3e7b5>
+80000328:	98264917          	auipc	x18,0x98264
+8000032c:	00b0d213          	srli	x4,x1,0xb
+80000330:	300d6e73          	csrrsi	x28,mstatus,26
+80000334:	3001dc73          	csrrwi	x24,mstatus,3
+80000338:	010b0463          	beq	x22,x16,80000340 <_start+0x340>
+8000033c:	001b0b93          	addi	x23,x22,1 # 8870b001 <__global_pointer$+0x87094b9>
+80000340:	b2ba8437          	lui	x8,0xb2ba8
+
+80000344 <_finish>:
+80000344:	0000006f          	jal	x0,80000344 <_finish>
