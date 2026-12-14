@@ -32,8 +32,7 @@ VCS_COV_FLAGS = -cm line+cond+fsm+tgl+branch -cm_dir ./coverage.vdb
 
 # Synopsys Runtime Flags (includes -cm_name $(COV_NAME) so all 50 seeds merge into coverage.vdb!)
 SIM_FLAGS = +UVM_TESTNAME=$(TESTNAME) +ntb_random_seed=$(SEED) \
-            -cm line+cond+fsm+tgl+branch -cm_name $(COV_NAME) -cm_dir ./coverage.vdb \
-            -l sim_$(COV_NAME).log
+            -cm line+cond+fsm+tgl+branch -cm_name $(COV_NAME) -cm_dir ./coverage.vdb 
 
 # ==============================================================================
 # Targets

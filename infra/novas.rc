@@ -300,7 +300,7 @@ covtblModulesList_V1.1_Condition_X_pos = 25
 covtblModulesList_V1.1_Condition_X_width = 0
 covtblModulesList_V1.1_Condition_X = false
 covtblModulesList_V1.1_Branch_pos = 26
-covtblModulesList_V1.1_Branch_width = 100
+covtblModulesList_V1.1_Branch_width = 137
 covtblModulesList_V1.1_Branch = true
 covtblModulesList_V1.1_Branch_U+C_pos = 27
 covtblModulesList_V1.1_Branch_U+C_width = 0
@@ -877,7 +877,7 @@ savePropStat = FALSE
 savePropDtl = TRUE
 [QtDialog]
 ApplPreferences = 608,261,750,510
-QwUserAskDlg = 831,510,324,130
+QwUserAskDlg = 831,431,324,130
 [Relationship]
 hideRecursiceNode = FALSE
 [Safety]
